@@ -57,11 +57,6 @@ TABLE_NAMES = {
 }
 
 
-# TODO: add access check to UserAccess table for any query that mentions data from an item
-# This includes Item, Layer, Structure, ImageOverlay, and Annotation elements
-# either user_id or user_token can be used to identify a user, though user_id is a column in UserAccess
-
-
 class fusionDB:
     def __init__(self, db_url: str, echo: bool = False):
 
